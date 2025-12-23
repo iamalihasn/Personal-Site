@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="style_01.css">
+</head>
+<body>
+
+<!-- Navbar -->
+<header>
+    <nav class="navbar">
+        <h2 class="logo">Ali<span>.</span></h2>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <button id="theme-toggle">🌙</button>
+    </nav>
+</header>
+
+<!-- Hero Section -->
+<section id="home" class="hero">
+    <p>I am a <span id="typing"></span></p>
+    <h1>Hello, I'm <span>Ali Hasan</span></h1>
+    <p>Web Developer | Programmer | Learner</p>
+    <a href="https://www.onlinegdb.com/myfiles" class="btn" target="_blank">View My Work</a>
+</section>
+
+<!-- About -->
+<section id="about" class="section">
+    <h2>About Me</h2>
+    <p>
+        I am a passionate web developer who loves building clean, responsive
+        and user-friendly websites. I enjoy learning new technologies and
+        improving my skills.
+    </p>
+</section>
+
+<!-- Skills -->
+<section id="skills" class="section">
+    <h2>My Skills</h2>
+    <div class="skills-container">
+        <div class="skill">HTML</div>
+        <div class="skill">CSS</div>
+        <div class="skill">JavaScript</div>
+        <div class="skill">Java</div>
+        <div class="skill">C</div>
+        <div class="skill">Data Structures</div>
+    </div>
+</section>
+
+<!-- Projects -->
+<section id="projects" class="section">
+    <h2>Projects</h2>
+    <div class="projects-container">
+        <div class="project-card">
+            <h3>Portfolio Website</h3>
+            <p>Responsive personal portfolio using HTML, CSS & JS.</p>
+        </div>
+        <div class="project-card">
+            <h3>Number Programs</h3>
+            <p>Armstrong, Fibonacci, Prime number programs.</p>
+        </div>
+        <!-- <div class="project-card">
+            <h3>Java Mini Apps</h3>
+            <p>Basic Java console & GUI applications.</p>
+        </div> -->
+    </div>
+</section>
+
+<!-- Contact -->
+<section id="contact" class="section">
+    <h2>Contact Me</h2>
+    <form id="contact-form">
+        <input type="text" id="name" placeholder="Your Name">
+        <input type="email" id="email" placeholder="Your Email">
+        <textarea id="message" placeholder="Your Message"></textarea>
+        <button type="submit" class="btn">Send Message</button>
+        <p id="form-msg"></p>
+    </form>
+</section>
+
+
+<!-- Scroll to top -->
+<button id="scrollTop">⬆️</button>
+
+<footer class="footer">
+    <p>© 2025 Ali Hasan | Connect with me</p>
+    <div class="social-links">
+        <a href="https://github.com/iamalihasn" target="_blank">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg">
+        </a>
+        <a href="https://www.linkedin.com/in/ali-hassan-128aa3256" target="_blank">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg">
+        </a>
+    </div>
+</footer>
+
+
+<script src="script.js"></script>
+</body>
+</html>
